@@ -693,7 +693,15 @@ footer .org2 strong{font-size:1.12em;color:var(--ai)}
 .stp .mk.st.done:hover{transform:rotate(-3deg) translateY(-3px)}
 @media (prefers-reduced-motion:reduce){.stp .mk{opacity:1}.stp .mk.st,.stp .mk.st::after{animation:none}}
 </style>
-<script>(function(){var m=document.querySelector(".mk");if(!m||!("IntersectionObserver" in window))return;document.documentElement.classList.add("stp");var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){m.classList.add("st");o.disconnect();m.addEventListener("animationend",function(ev){if(ev.animationName==="stampIn"){m.classList.add("done");}});}});},{threshold:.6});o.observe(m);})();</script>
+<script>(function(){var m=document.querySelector(".mk");if(!m||!("IntersectionObserver" in window))return;document.documentElement.classList.add("stp");var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){m.classList.add("st");o.disconnect();m.addEventListener("animationend",function(ev){if(ev.animationName==="pressIn"){m.classList.add("done");}});}});},{threshold:.6});o.observe(m);})();</script>
 
+
+<style>
+.stp .mk.st{animation-name:pressIn}
+.stp .mk.st::after{display:none}
+@keyframes pressIn{0%{opacity:0;transform:scale(1.8);box-shadow:0 40px 60px #1d2b5533}55%{opacity:1;transform:scale(.93);box-shadow:0 1px 2px #1d2b5544}75%{transform:scale(1.03)}100%{opacity:1;transform:none;box-shadow:0 6px 16px #1d2b551f}}
+.stp .mk.st.done{transform:none}
+.stp .mk.st.done:hover{transform:translateY(-3px)}
+</style>
 </body>
 </html>
