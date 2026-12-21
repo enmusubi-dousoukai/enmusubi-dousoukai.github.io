@@ -102,7 +102,7 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
     <li><h3>どんな人かわかる安心</h3><p>卒業期と名前で、共通の知り合いがたどれます。まったく知らない人と出会うより、ずっと気持ちがらくです。</p></li>
    </ul>
   </div>
-  <figure class="rv"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/151230%20Kume-Shiseibyo%20Naha%20Okinawa%20pref%20Japan01n.jpg?width=900" alt="赤い瓦屋根の久米至聖廟（孔子廟）の大成殿" loading="lazy"><figcaption>会場から歩いて5分ほどの久米至聖廟。学問の祖・孔子をまつる、学び舎の街の象徴です。</figcaption></figure>
+  <figure class="rv"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/151230%20Kume-Shiseibyo%20Naha%20Okinawa%20pref%20Japan01n.jpg?width=900" alt="赤い瓦屋根の久米至聖廟（孔子廟）の大成殿" loading="lazy"><figcaption>会場から歩いて7分ほどの久米至聖廟。学問の祖・孔子をまつる、学び舎の街の象徴です。</figcaption></figure>
  </div>
 </section>
 
@@ -423,7 +423,7 @@ function parkSVG(){
  M.g.c.forEach(function(d){s+='<path d="'+d+'" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>'});
  M.g.b.forEach(function(d){s+='<path d="'+d+'" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round"/>'});
  M.g.a.forEach(function(d){s+='<path d="'+d+'" fill="none" stroke="#e9cf9c" stroke-width="24" stroke-linecap="round"/><path d="'+d+'" fill="none" stroke="#fbe9c4" stroke-width="19" stroke-linecap="round"/>'});
- [100,200,300].forEach(function(r,i){s+='<circle cx="0" cy="0" r="'+r+'" fill="none" stroke="#c22f4b" stroke-width="2" stroke-dasharray="8 8" opacity=".45"/><text x="'+(r*.707+4)+'" y="'+(r*.707+18)+'" font-size="17" fill="#c22f4b" font-weight="700" stroke="#fff" stroke-width="5" paint-order="stroke">歩いて約'+[2,3,5][i]+'分</text>'});
+ [100,200,300].forEach(function(r,i){s+='<circle cx="0" cy="0" r="'+r+'" fill="none" stroke="#c22f4b" stroke-width="2" stroke-dasharray="8 8" opacity=".45"/><text x="'+(-r*.707-6)+'" y="'+(r*.707+18)+'" text-anchor="end" font-size="17" fill="#c22f4b" font-weight="700" stroke="#fff" stroke-width="5" paint-order="stroke">歩いて約'+[2,3,5][i]+'分</text>'});
  M.n.forEach(function(n){if(Math.abs(n[1])>300||n[2]<-280||n[2]>240)return;var a=n[3];if(a>90)a-=180;if(a<-90)a+=180;s+='<text transform="translate('+n[1]+' '+n[2]+') rotate('+a+')" text-anchor="middle" dy="6" font-size="17" fill="#6a6f86" stroke="#fbe9c4" stroke-width="5" paint-order="stroke">'+n[0]+'</text>'});
  s+='<circle class="pulse" cx="0" cy="0" r="22" fill="#c22f4b"/><circle cx="0" cy="0" r="20" fill="#c22f4b" stroke="#fff" stroke-width="4"/><text x="0" y="8" text-anchor="middle" font-size="22" fill="#fff" font-weight="700">会</text><text x="-28" y="34" text-anchor="end" font-size="20" font-weight="700" fill="#c22f4b" stroke="#fff" stroke-width="6" paint-order="stroke">銀舎OKINAWA</text>';
  PK.forEach(function(p,i){s+='<g class="pk" data-i="'+i+'" style="animation-delay:'+(.15*i)+'s"><rect x="'+(p[2]-19)+'" y="'+(p[3]-15)+'" width="38" height="30" rx="7" fill="#2f8f5b" stroke="#fff" stroke-width="3"/><text x="'+p[2]+'" y="'+(p[3]+7)+'" text-anchor="middle" font-size="18" fill="#fff" font-weight="700">P'+(i+1)+'</text></g>'});
