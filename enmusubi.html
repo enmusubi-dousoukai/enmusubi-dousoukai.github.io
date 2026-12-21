@@ -159,6 +159,44 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
 .site .bar a{color:#fff;font-weight:700}
 .site iframe{display:block;width:100%;height:560px;border:0}
 </style>
+<style>
+.meirin .mg{display:grid;grid-template-columns:1fr 1.1fr;gap:36px;align-items:start}
+.meirin .ph{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.meirin .ph img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;display:block}
+.meirin .ph img:first-child{grid-column:span 2;aspect-ratio:16/10}
+.meirin .ph figcaption{grid-column:span 2;font-size:.85rem;color:#4a5170}
+.meirin figure{margin:0}
+.meirin p{margin:0 0 16px}
+.tl{list-style:none;margin:6px 0 18px;padding:0;border-left:3px solid var(--usu)}
+.tl li{position:relative;padding:4px 0 10px 22px;line-height:1.6}
+.tl li::before{content:"";position:absolute;left:-8px;top:10px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--ai)}
+.tl li.key::before{border-color:var(--beni);background:var(--beni)}
+.tl b{display:inline-block;min-width:3.2em;color:var(--beni);font-family:"Zen Old Mincho",serif}
+.tl li.rv:nth-child(2){transition-delay:.1s}.tl li.rv:nth-child(3){transition-delay:.2s}.tl li.rv:nth-child(4){transition-delay:.3s}.tl li.rv:nth-child(5){transition-delay:.4s}
+.meirin .walk{display:inline-block;background:var(--usu);border-radius:999px;padding:6px 18px;font-weight:700;color:var(--ai);font-size:.95rem}
+@media(max-width:760px){.meirin .mg{grid-template-columns:1fr;gap:22px}}
+</style>
+<section class="meirin" id="meirin">
+ <div class="in">
+  <h2 class="rv"><span class="sub">会場のそばの学び舎</span>琉球で最初の公立学校「明倫堂」</h2>
+  <div class="mg">
+   <figure class="ph rv"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/151230%20Kume-Shiseibyo%20Naha%20Okinawa%20pref%20Japan01n.jpg?width=900" alt="赤い瓦屋根の久米至聖廟の大成殿" loading="lazy"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/151230%20Kume-Shiseibyo%20Naha%20Okinawa%20pref%20Japan02bs5.jpg?width=600" alt="久米至聖廟の門" loading="lazy"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/151230%20Kume-Shiseibyo%20Naha%20Okinawa%20pref%20Japan05n.jpg?width=600" alt="久米至聖廟の境内" loading="lazy"><figcaption>久米至聖廟（孔子廟）。明倫堂はこの敷地の中にあります。</figcaption></figure>
+   <div>
+    <p class="rv">会場から歩いて7分ほどの松山公園に、久米至聖廟（孔子廟）があります。その中の「明倫堂（めいりんどう）」は、琉球王国の時代につくられた、琉球で最初の公立学校とされる学び舎です。若い人たちが儒学や外交の文書づくりを学び、王国の役人をめざしました。</p>
+    <ul class="tl">
+     <li class="rv"><b>1676</b>久米村に孔子廟が建てられる</li>
+     <li class="rv key"><b>1718</b>程順則が明倫堂を開き、儒学の教育が始まる</li>
+     <li class="rv"><b>1944</b>10・10空襲で、建物も蔵書も失われる</li>
+     <li class="rv"><b>1975</b>那覇市若狭に再建</li>
+     <li class="rv key"><b>2013</b>久米の松山公園へ移り、いまに至る</li>
+    </ul>
+    <p class="rv">いまも地域に向けて論語の講座が開かれています。300年前から学びが受け継がれてきた久米で、同じ学び舎で育った人どうしが集まります。</p>
+    <p class="rv"><span class="walk">会場から歩いて7分ほど</span></p>
+   </div>
+  </div>
+ </div>
+</section>
+
 <section class="venue" id="venue">
  <div class="in">
   <h2 class="rv"><span class="sub">会場</span>銀舎OKINAWA ― アンティークと絵とピアノの館</h2>
@@ -440,7 +478,7 @@ footer .cr{color:#aab3d3;flex:1 1 100%;line-height:1.7;overflow-wrap:anywhere}
  <div class="in">
   <p><strong>開邦えんむすび同窓会</strong><br>主催・調査実施：株式会社I Labs（崎原有希）</p>
   <a class="mk" href="https://yuimaru-fasting.github.io/web.html" target="_blank" rel="noopener"><img src="https://yuimaru-fasting.github.io/logo-mark.svg" alt=""><span>このホームページをつくったのは<br><b>ぬちぐすいデータラボ SHOKO</b></span></a>
-  <p class="cr">写真：シャンパングラス Myriam Zilles（CC0）／グランドピアノ Gryffindor（CC BY-SA 3.0）／キャンドルの食卓 Till Krech（CC BY 2.0）／鍵盤 Jcrg34（CC BY-SA 4.0）／沖縄の夕暮れ Ray_go（CC BY-SA 4.0）／旭橋駅のゆいレール Mk2010（CC BY-SA 3.0）／久米孔子廟バス停 NORTLAUKAU 26088 JP（CC0）。いずれも<a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>より、表示に合わせて切り取り。2階ギャラリーの写真は会場より。地図データ © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors。</p>
+  <p class="cr">写真：久米至聖廟 663highland（CC BY 2.5）／シャンパングラス Myriam Zilles（CC0）／グランドピアノ Gryffindor（CC BY-SA 3.0）／キャンドルの食卓 Till Krech（CC BY 2.0）／鍵盤 Jcrg34（CC BY-SA 4.0）／沖縄の夕暮れ Ray_go（CC BY-SA 4.0）／旭橋駅のゆいレール Mk2010（CC BY-SA 3.0）／久米孔子廟バス停 NORTLAUKAU 26088 JP（CC0）。いずれも<a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>より、表示に合わせて切り取り。2階ギャラリーの写真は会場より。地図データ © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors。</p>
  </div>
 </footer>
 
