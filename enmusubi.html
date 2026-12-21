@@ -388,11 +388,12 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
 <section class="join" id="join">
  <div class="in rv">
   <h2><span class="sub">申し込み</span>参加を申し込む</h2>
-  <p>申し込みはGoogleフォームで受け付けます。2〜3分で終わります。</p>
+  <p>申し込みは、主催・崎原有希のInstagramへのDMで受け付けます。</p>
   <p class="dead">定員6名・締切 2027年1月4日（月）</p>
-  <ul class="items"><li>お名前・ふりがな・卒業期</li><li>メールアドレス</li><li>独身であることの確認（自己申告）</li></ul>
-  <details class="jd"><summary>この画面で申込フォームをひらく</summary><div class="fw"><iframe src="https://docs.google.com/forms/d/e/1FAIpQLSe0mILcIe0h6bmEr0pR1qFOH1DIiGaponVxDuo0mmjXILFQHQ/viewform?embedded=true" title="参加申込フォーム" loading="lazy">読み込んでいます…</iframe></div></details>
-  <div><a class="btn red" id="formBtn" href="https://docs.google.com/forms/d/e/1FAIpQLSe0mILcIe0h6bmEr0pR1qFOH1DIiGaponVxDuo0mmjXILFQHQ/viewform" target="_blank" rel="noopener">別の画面でフォームを開く</a></div>
+  <a class="dmc" href="https://www.instagram.com/sky_haru10o8" target="_blank" rel="noopener"><img src="sakihara.jpg" width="60" height="60" alt="崎原有希さんの写真"><span><b>崎原有希</b>@sky_haru10o8</span></a>
+  <ol class="steps"><li>Instagramで崎原有希（@sky_haru10o8）を開く</li><li>DMで「えんむすび同窓会、参加希望」と送る</li><li>お名前・ふりがな・卒業期と、独身であること（自己申告）をそえる</li></ol>
+  <div><a class="btn red" id="formBtn" href="https://www.instagram.com/sky_haru10o8" target="_blank" rel="noopener">Instagramを開く</a></div>
+  <p class="pay">参加費のお支払い方法は、お申し込みのあとにご案内します。</p>
   <p class="soon" id="closed" hidden>申し込みの受付は終了しました。</p>
  </div>
 </section>
@@ -499,20 +500,20 @@ var FILM=[["https://static.wixstatic.com/media/4fc441_8866746739e1440b8479f917c6
 var one=FILM.map(function(f){return '<figure><img src="'+f[0]+'" alt="" loading="lazy" onerror="this.parentNode.remove()"><figcaption>'+f[1]+'</figcaption></figure>'}).join("");
 var fm=document.getElementById("film");if(fm)fm.innerHTML=one+one;
 
-var PK=[["Dパーキング","久米1丁目18",107,25,2],["ザ・パーク久米第4","久米1-20-2",127,-44,2],["タイムズ辻2丁目第4","辻2丁目6",0,-198,3],["Ｄビルパーキング","辻2丁目2",103,-207,4],["ザ・パーク久米第9","久米1-7-8",146,-212,4],["トロピカルパーキング久米","久米1-3-14",241,145,5],["タイムズ沖縄東町","東町27-12",212,195,5],["タイムズ辻2丁目第5","辻2丁目20",-250,-194,5]];
+var PK=[["Dパーキング","久米1丁目18",107,25,2],["ザ・パーク久米第4","久米1-20-2",127,-44,2],["タイムズ辻2丁目第4","辻2丁目6",0,-198,3],["Ｄビルパーキング","辻2丁目2",103,-207,4],["ザ・パーク久米第9","久米1-7-8",146,-212,4],["トロピカルパーキング久米","久米1-3-14",241,145,5],["タイムズ沖縄東町","東町27-12",212,195,5],["タイムズ辻2丁目第5","辻2丁目20",-250,-194,5],["三井のリパーク 松山公園","松山1-17-19・最初の1時間無料、以降1時間100円",496,-332,9,1]];
 function parkSVG(){
  var M=window.EN_MAP;if(!M)return "";
- var s='<svg viewBox="-320 -290 640 540" role="img" aria-label="会場と、まわりの有料駐車場8か所の位置">';
- s+='<rect x="-320" y="-290" width="640" height="540" fill="#e9edf5"/>';
+ var s='<svg viewBox="-320 -385 880 635" role="img" aria-label="会場と、まわりの有料駐車場8か所の位置">';
+ s+='<rect x="-320" y="-385" width="880" height="635" fill="#e9edf5"/>';
  M.g.park.forEach(function(d){s+='<path d="'+d+'" fill="#d4e8cf"/>'});
  M.g.c.forEach(function(d){s+='<path d="'+d+'" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>'});
  M.g.b.forEach(function(d){s+='<path d="'+d+'" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round"/>'});
  M.g.a.forEach(function(d){s+='<path d="'+d+'" fill="none" stroke="#e9cf9c" stroke-width="24" stroke-linecap="round"/><path d="'+d+'" fill="none" stroke="#fbe9c4" stroke-width="19" stroke-linecap="round"/>'});
  [100,200,300].forEach(function(r,i){s+='<circle cx="0" cy="0" r="'+r+'" fill="none" stroke="#c22f4b" stroke-width="2" stroke-dasharray="8 8" opacity=".45"/><text x="'+(-r*.707-6)+'" y="'+(r*.707+18)+'" text-anchor="end" font-size="17" fill="#c22f4b" font-weight="700" stroke="#fff" stroke-width="5" paint-order="stroke">歩いて約'+[2,3,5][i]+'分</text>'});
- M.n.forEach(function(n){if(Math.abs(n[1])>300||n[2]<-280||n[2]>240)return;var a=n[3];if(a>90)a-=180;if(a<-90)a+=180;s+='<text transform="translate('+n[1]+' '+n[2]+') rotate('+a+')" text-anchor="middle" dy="6" font-size="17" fill="#6a6f86" stroke="#fbe9c4" stroke-width="5" paint-order="stroke">'+n[0]+'</text>'});
+ M.n.forEach(function(n){if(n[1]<-300||n[1]>545||n[2]<-375||n[2]>240)return;var a=n[3];if(a>90)a-=180;if(a<-90)a+=180;s+='<text transform="translate('+n[1]+' '+n[2]+') rotate('+a+')" text-anchor="middle" dy="6" font-size="17" fill="#6a6f86" stroke="#fbe9c4" stroke-width="5" paint-order="stroke">'+n[0]+'</text>'});
  s+='<circle class="pulse" cx="0" cy="0" r="22" fill="#c22f4b"/><circle cx="0" cy="0" r="20" fill="#c22f4b" stroke="#fff" stroke-width="4"/><text x="0" y="8" text-anchor="middle" font-size="22" fill="#fff" font-weight="700">会</text><text x="-28" y="34" text-anchor="end" font-size="20" font-weight="700" fill="#c22f4b" stroke="#fff" stroke-width="6" paint-order="stroke">銀舎OKINAWA</text>';
- PK.forEach(function(p,i){s+='<g class="pk" data-i="'+i+'" style="animation-delay:'+(.15*i)+'s"><rect x="'+(p[2]-19)+'" y="'+(p[3]-15)+'" width="38" height="30" rx="7" fill="#2f8f5b" stroke="#fff" stroke-width="3"/><text x="'+p[2]+'" y="'+(p[3]+7)+'" text-anchor="middle" font-size="18" fill="#fff" font-weight="700">P'+(i+1)+'</text></g>'});
- s+='<g transform="translate(290 -255)"><path d="M0 -22 L9 4 L0 -2 L-9 4Z" fill="#1d2b55"/><text y="22" text-anchor="middle" font-size="16" fill="#1d2b55">北</text></g>';
+ PK.forEach(function(p,i){s+='<g class="pk" data-i="'+i+'" style="animation-delay:'+(.15*i)+'s"><rect x="'+(p[2]-19)+'" y="'+(p[3]-15)+'" width="38" height="30" rx="7" fill="'+(p[5]?"#e07b1a":"#2f8f5b")+'" stroke="#fff" stroke-width="3"/><text x="'+p[2]+'" y="'+(p[3]+7)+'" text-anchor="middle" font-size="18" fill="#fff" font-weight="700">P'+(i+1)+'</text></g>'});
+ s+='<g transform="translate(535 -350)"><path d="M0 -22 L9 4 L0 -2 L-9 4Z" fill="#1d2b55"/><text y="22" text-anchor="middle" font-size="16" fill="#1d2b55">北</text></g>';
  return s+'</svg>';
 }
 function mapSVG(){
@@ -545,7 +546,7 @@ function mapSVG(){
 }
 var map=document.getElementById("map");map.innerHTML=mapSVG();
 var pm=document.getElementById("pmap"),pl=document.getElementById("plist");pm.innerHTML=parkSVG();
-pl.innerHTML=PK.map(function(p,i){return '<li data-i="'+i+'" tabindex="0"><b>P'+(i+1)+'</b><span>'+p[0]+'<br><small>'+p[1]+'</small></span><span class="w">徒歩約'+p[4]+'分</span></li>'}).join("");
+pl.innerHTML=PK.map(function(p,i){return '<li data-i="'+i+'"'+(p[5]?' class="cheap"':'')+' tabindex="0"><b>P'+(i+1)+'</b><span>'+p[0]+'<br><small>'+p[1]+'</small></span><span class="w">徒歩約'+p[4]+'分</span></li>'}).join("");
 function hi(i){pm.querySelectorAll(".pk").forEach(function(g){g.classList.toggle("hi",g.dataset.i==i)});pl.querySelectorAll("li").forEach(function(l){l.classList.toggle("hi",l.dataset.i==i)})}
 pl.querySelectorAll("li").forEach(function(l){["mouseenter","focus","click"].forEach(function(ev){l.addEventListener(ev,function(){hi(l.dataset.i)})})});
 pm.querySelectorAll(".pk").forEach(function(g){g.addEventListener("mouseenter",function(){hi(g.dataset.i)})});
@@ -665,6 +666,17 @@ footer .org2 strong{font-size:1.12em;color:var(--ai)}
  .ig .row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
  .ig .row>div{flex:0 0 72vw;height:330px;scroll-snap-align:start}
 }
+</style>
+<style>
+.join .dmc{display:flex;width:max-content;max-width:100%;align-items:center;gap:14px;background:#fff;border-radius:999px;padding:8px 26px 8px 8px;margin:6px auto 16px;color:var(--ai);text-decoration:none;box-shadow:0 6px 16px #1d2b551f;text-align:left;line-height:1.4;transition:transform .25s}
+.join .dmc:hover{transform:translateY(-2px)}
+.join .dmc img{width:60px;height:60px;border-radius:50%;object-fit:cover}
+.join .dmc b{display:block;font-size:1.05rem}
+.join .steps{display:inline-block;text-align:left;margin:0 0 22px;padding-left:1.4em;line-height:1.8}
+.join .pay{font-size:.9rem;color:#4a5170;margin-top:16px}
+#plist li.cheap{box-shadow:inset 0 0 0 2px #f2bd85}
+#plist li.cheap b{background:#e07b1a}
+@media(max-width:760px){#plist li.cheap{grid-column:1/-1}#plist li.cheap small{display:inline}}
 </style>
 </body>
 </html>
