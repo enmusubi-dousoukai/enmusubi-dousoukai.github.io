@@ -48,7 +48,7 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
 .hero h1{font-size:clamp(2.1rem,6.4vw,3.6rem);margin:6px 0 4px}
 .hero .lead{font-size:clamp(1.05rem,2.6vw,1.3rem);margin:0 0 24px}
 .when{display:inline-block;border:1px solid #ffffff55;border-radius:999px;padding:8px 22px;margin:0 0 24px;font-weight:700}
-.when small{font-weight:400;opacity:.85}
+.when small{font-weight:400;opacity:.85;white-space:nowrap}
 .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .hero .btn.line{color:#fff}
 .film{margin-top:44px;overflow:hidden;position:relative}
@@ -108,7 +108,7 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
 .venue{background:var(--usu)}
 .venue .vg{display:grid;grid-template-columns:1.25fr 1fr;gap:32px;align-items:start}
 .venue figure{margin:0;overflow:hidden;border-radius:16px}
-.venue figure img{width:100%;display:block;transition:transform 6s ease}
+.venue figure img{width:100%;height:auto;display:block;transition:transform 6s ease}
 .venue figure:hover img{transform:scale(1.06)}
 .floors{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:10px}
 .floors li{display:grid;grid-template-columns:3.2em 1fr;gap:12px;background:#fff;border-radius:12px;padding:12px 16px;align-items:center}
@@ -419,7 +419,7 @@ function mapSVG(){
  s+='<circle class="pulse" cx="0" cy="0" r="30" fill="#c22f4b"/><circle cx="0" cy="0" r="24" fill="#c22f4b" stroke="#fff" stroke-width="5"/><text x="0" y="9" text-anchor="middle" font-size="26" fill="#fff" font-weight="700">会</text>';
  s+='<text x="-40" y="-40" text-anchor="end" font-size="28" font-weight="700" fill="#c22f4b" stroke="#fff" stroke-width="7" paint-order="stroke">銀舎OKINAWA</text>';
  s+='<g transform="translate(850 -250)"><path d="M0 -26 L10 4 L0 -2 L-10 4Z" fill="#1d2b55"/><text y="26" text-anchor="middle" font-size="18" fill="#1d2b55">北</text></g>';
- s+='<g transform="translate(-230 490)"><path d="M0 0H125" stroke="#1d2b55" stroke-width="4"/><text x="62" y="-10" text-anchor="middle" font-size="18" fill="#1d2b55">250m</text></g>';
+ s+='<g transform="translate(-230 490)"><path d="M0 0H250" stroke="#1d2b55" stroke-width="4"/><text x="125" y="-10" text-anchor="middle" font-size="18" fill="#1d2b55">250m</text></g>';
  return s+'</svg>';
 }
 var map=document.getElementById("map");map.innerHTML=mapSVG();
