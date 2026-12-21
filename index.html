@@ -683,5 +683,17 @@ footer .org2 strong{font-size:1.12em;color:var(--ai)}
 <style>footer .org2 .adr{display:block;font-size:.82rem;color:#5b6280;margin-top:2px}</style>
 <style>.meirin .src{font-size:.8rem;color:#5b6280;line-height:1.7;margin-top:6px}.meirin .src a{color:#5b6280}</style>
 <style>.join .min{font-size:.9rem;color:#b3263e;font-weight:700;margin:4px 0 8px}</style>
+<style>
+.stp .mk{opacity:0}
+.stp .mk.st{position:relative;opacity:1;animation:stampIn .7s cubic-bezier(.2,.9,.3,1.2) both}
+.stp .mk.st::after{content:"";position:absolute;inset:-6px;border:3px solid #c8323f;border-radius:20px;opacity:0;pointer-events:none;animation:stampInk .9s ease-out .38s both}
+@keyframes stampIn{0%{opacity:0;transform:scale(2.3) rotate(-16deg);box-shadow:0 40px 60px #1d2b5533}55%{opacity:1;transform:scale(.9) rotate(-3deg);box-shadow:0 1px 2px #1d2b5544}72%{transform:scale(1.05) rotate(-3deg)}100%{opacity:1;transform:scale(1) rotate(-3deg);box-shadow:0 6px 16px #1d2b551f}}
+@keyframes stampInk{0%{opacity:.9;transform:scale(.96)}100%{opacity:0;transform:scale(1.18)}}
+.stp .mk.st.done{animation:none;transform:rotate(-3deg)}
+.stp .mk.st.done:hover{transform:rotate(-3deg) translateY(-3px)}
+@media (prefers-reduced-motion:reduce){.stp .mk{opacity:1}.stp .mk.st,.stp .mk.st::after{animation:none}}
+</style>
+<script>(function(){var m=document.querySelector(".mk");if(!m||!("IntersectionObserver" in window))return;document.documentElement.classList.add("stp");var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){m.classList.add("st");o.disconnect();m.addEventListener("animationend",function(ev){if(ev.animationName==="stampIn"){m.classList.add("done");}});}});},{threshold:.6});o.observe(m);})();</script>
+
 </body>
 </html>
