@@ -58,6 +58,7 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
 .film figcaption{position:absolute;left:8px;bottom:8px;background:#141d3dcc;color:#fff;font-size:.78rem;padding:2px 10px;border-radius:999px}
 @keyframes pan{to{transform:translateX(-50%)}}
 .film:hover .track{animation-play-state:paused}
+.hero .dl{margin:-10px 0 22px;font-size:.98rem;font-weight:700;color:#ffd1da}
 </style>
 <header class="hero">
  <div class="in">
@@ -72,6 +73,7 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
   <h1>開邦えんむすび<span class="nb">同窓会</span></h1>
   <p class="lead">同じ学び舎で育った人と、これからの人生を。</p>
   <p class="when">2027年1月15日（金）18:00〜20:00 <small>那覇・銀舎OKINAWA</small></p>
+  <p class="dl">申込締切 2027年1月4日（月）</p>
   <div class="btns"><a class="btn red" href="#join">参加を申し込む</a><a class="btn line" href="#access">会場への行きかた</a></div>
  </div>
  <div class="film" aria-hidden="true"><div class="track" id="film"></div></div>
@@ -127,7 +129,7 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
  <div class="in">
   <h2 class="rv"><span class="sub">会場</span>銀舎OKINAWA ― アンティークと絵とピアノの館</h2>
   <div class="vg">
-   <figure class="rv"><img src="gallery.jpg" alt="木の壁に油絵が飾られた2階ギャラリー。緑のクロスの大きなテーブルに花柄のお皿とカップが並ぶ" width="960" height="720" onerror="this.parentNode.style.display='none'"></figure>
+   <figure class="rv"><img src="21455A17-852E-4CC9-986B-C4FADC634269.jpg" alt="木の壁に油絵が飾られた2階ギャラリー。緑のクロスの大きなテーブルに花柄のお皿とカップが並ぶ" width="960" height="720" onerror="this.parentNode.style.display='none'"></figure>
    <div class="rv">
     <ul class="floors">
      <li><b>3階</b><span>1936年製のスタインウェイがある音楽サロン。まずここで、ピアノの音を聴きます。</span></li>
@@ -137,6 +139,7 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
     <dl>
      <dt>日時</dt><dd>2027年1月15日（金）18:00〜20:00</dd>
      <dt>参加費</dt><dd>10,000円（軽食・飲み物、運営費を含みます）</dd>
+     <dt>申込締切</dt><dd>2027年1月4日（月）</dd>
      <dt>住所</dt><dd>那覇市久米1-25-12 銀舎OKINAWA</dd>
     </dl>
    </div>
@@ -155,6 +158,9 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
 .flow li:last-child::before{background:var(--beni)}
 .flow h3{font-size:1.05rem;margin:0 0 4px;color:var(--ai)}
 .flow li p{margin:0;font-size:.92rem;line-height:1.75}
+.mc{margin-top:30px;display:flex;gap:20px;align-items:center;background:#fff;border-radius:18px;padding:18px 24px;box-shadow:0 1px 0 #1d2b5514,0 8px 24px #1d2b550f;max-width:640px}
+.mc img{width:96px;height:96px;flex:none;border-radius:50%;object-fit:cover;border:4px solid var(--beni)}
+.mc p{margin:0}.mc .role{color:var(--beni);font-weight:700;font-size:.9rem}.mc .nm{font-family:"Zen Old Mincho",serif;font-size:1.45rem;color:var(--ai);font-weight:700;line-height:1.4}
 .flow .note{margin:18px 0 0;font-size:.9rem;color:#4a5170}
 .flow li.rv:nth-child(2){transition-delay:.12s}.flow li.rv:nth-child(3){transition-delay:.24s}.flow li.rv:nth-child(4){transition-delay:.36s}.flow li.rv:nth-child(5){transition-delay:.48s}
 </style>
@@ -169,6 +175,7 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
    <li class="rv"><h3>カードに記入</h3><p>「また話したい人」を、そっと書いて提出。</p></li>
   </ol>
   <p class="note rv">軽食（調理済み）と飲み物をご用意します。会場は飲食の専門店ではないので、つまみながら話せる軽食です。</p>
+  <div class="mc rv"><img src="sakihara.jpg" alt="崎原有希さん" width="150" height="150"><div><p class="role">司会・進行</p><p class="nm">崎原 有希</p><p>株式会社I Labs 代表。当日は進行役として、席がわりや話のきっかけづくりをお手伝いします。</p></div></div>
  </div>
 </section>
 
@@ -222,6 +229,20 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
 .pane .warn{background:#fff3f5;border-left:4px solid var(--beni);padding:10px 14px;border-radius:8px;font-size:.93rem}
 .access .addr{margin:18px 0 0;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .access .addr .btn{padding:10px 22px;color:var(--ai)}
+.park{margin-top:48px}.park h3{color:var(--ai);font-size:1.35rem;margin:0 0 14px}
+.pg{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;align-items:start}
+#pmap{background:#e9edf5;border-radius:18px;overflow:hidden}#pmap svg{display:block;width:100%;height:auto}
+#plist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+#plist li{display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;background:#fff;border-radius:12px;padding:8px 14px;cursor:pointer;transition:background .2s,transform .2s;line-height:1.5}
+#plist li b{display:grid;place-items:center;height:32px;border-radius:8px;background:#2f8f5b;color:#fff}
+#plist li small{color:#5b6280}#plist li .w{font-weight:700;color:var(--ai);white-space:nowrap;font-size:.92rem}
+#plist li.hi{background:#e3f3ea;transform:translateX(4px)}
+.pk rect{transition:fill .2s}.pk.hi rect{fill:#c22f4b}
+.park .pk{opacity:0}.park.on .pk{opacity:1;animation:drop .7s cubic-bezier(.3,1.6,.5,1) both;transform-box:fill-box;transform-origin:center bottom}
+@keyframes drop{from{opacity:0;transform:translateY(-40px)}to{opacity:1;transform:none}}
+.park .warn{background:#fff3f5;border-left:4px solid var(--beni);padding:10px 14px;border-radius:8px;font-size:.93rem;margin:16px 0 0}
+@media(max-width:760px){.pg{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.park .pk{opacity:1}}
 .m-rt{fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:0;transition:opacity .4s}
 .m-rt.on{opacity:1;animation:route 2.6s ease forwards}
 @keyframes route{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
@@ -260,16 +281,12 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
     </div>
     <div class="pane" id="p-car">
      <h3>近くの有料駐車場をご利用ください</h3>
-     <ul>
-      <li><b>P1</b> Dパーキング（久米1丁目18）</li>
-      <li><b>P2</b> ザ・パーク久米第4（久米1-20-2）</li>
-      <li><b>P3</b> タイムズ辻2丁目第4（辻2丁目6）</li>
-     </ul>
-     <p class="warn">会場に駐車場があるかは確認中です。ここに挙げたのは会場と提携していない一般の駐車場で、料金・台数・空きは当日現地でご確認ください。会では飲み物をお出しするので、運転する方はお酒を控えてください。</p>
+     <p>会場から歩いて2〜5分の有料駐車場を、このすぐ下の<a href="#parking">「近くの駐車場」の図</a>にまとめました。</p>
     </div>
    </div>
   </div>
   <div class="addr rv"><span>〒900-0033 那覇市久米1-25-12 銀舎OKINAWA</span><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=%E9%8A%80%E8%88%8EOkinawa%20%E9%82%A3%E8%A6%87%E5%B8%82%E4%B9%85%E7%B1%B31-25-12" target="_blank" rel="noopener">Googleマップで開く</a></div>
+  <div class="park rv" id="parking"><h3>近くの駐車場</h3><div class="pg"><div id="pmap" aria-label="会場のまわりの有料駐車場の地図"></div><ol id="plist"></ol></div><p class="warn">ここに挙げたのは、会場と提携していない一般の有料駐車場です（2026年12月時点）。料金・台数・空きは現地でご確認ください。会場に駐車場があるかは確認中です。会では飲み物をお出しするので、運転する方はお酒を控えてください。</p></div>
  </div>
 </section>
 
@@ -292,6 +309,7 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
      <li>卒業期、県内・県外・海外は問いません</li>
      <li>申し込みのときに、卒業期と独身であることを確認します</li>
      <li>参加費は10,000円（軽食・飲み物つき）</li>
+     <li>申込締切は2027年1月4日（月）</li>
     </ul>
    </div>
    <div class="box rv">
@@ -314,12 +332,14 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
 .join p{margin:0 auto 22px;max-width:36em}
 .join .btn.red[aria-disabled=true]{background:#ffffff26;cursor:default}
 .join .soon{font-size:.9rem;opacity:.85;margin-top:12px}
+.join .dead{display:inline-block;border:1.5px solid #ffffff88;border-radius:999px;padding:6px 22px;font-weight:700;font-size:1.05rem}
 .join .items{display:inline-block;text-align:left;margin:0 0 26px;padding-left:1.2em}
 </style>
 <section class="join" id="join">
  <div class="in rv">
   <h2><span class="sub">申し込み</span>参加を申し込む</h2>
   <p>申し込みはGoogleフォームで受け付けます。2〜3分で終わります。</p>
+  <p class="dead">締切 2027年1月4日（月）</p>
   <ul class="items"><li>お名前・卒業期</li><li>連絡先（メールアドレス）</li><li>独身であることの確認</li></ul>
   <div><a class="btn red" id="formBtn" href="#join" aria-disabled="true">申込フォームは準備中です</a></div>
   <p class="soon">フォームができしだい、ここから申し込めるようになります。</p>
@@ -390,10 +410,26 @@ var FORM_URL="";
 if(FORM_URL){var b=document.getElementById("formBtn");b.href=FORM_URL;b.target="_blank";b.rel="noopener";b.removeAttribute("aria-disabled");b.textContent="Googleフォームで申し込む";document.querySelector(".soon").remove();}
 
 var C="https://commons.wikimedia.org/wiki/Special:FilePath/";
-var FILM=[["gallery.jpg","会場の2階ギャラリー"],[C+"151230%20Kume-Shiseibyo%20Naha%20Okinawa%20pref%20Japan02bs5.jpg?width=500","久米至聖廟の門"],[C+"Fukushuen%2020250504123103.jpg?width=500","福州園"],[C+"151230%20Kume-Shiseibyo%20Naha%20Okinawa%20pref%20Japan01n.jpg?width=500","久米至聖廟"],[C+"Fukushuen%2020250504123901.jpg?width=500","福州園の池"],[C+"Okinawa%20Monorail%201203%2B1103%20at%20Asahibashi%20Station%2020111127.jpg?width=500","旭橋駅"]];
+var FILM=[["21455A17-852E-4CC9-986B-C4FADC634269.jpg","会場の2階ギャラリー"],[C+"151230%20Kume-Shiseibyo%20Naha%20Okinawa%20pref%20Japan02bs5.jpg?width=500","久米至聖廟の門"],[C+"Fukushuen%2020250504123103.jpg?width=500","福州園"],[C+"151230%20Kume-Shiseibyo%20Naha%20Okinawa%20pref%20Japan01n.jpg?width=500","久米至聖廟"],[C+"Fukushuen%2020250504123901.jpg?width=500","福州園の池"],[C+"Okinawa%20Monorail%201203%2B1103%20at%20Asahibashi%20Station%2020111127.jpg?width=500","旭橋駅"]];
 var one=FILM.map(function(f){return '<figure><img src="'+f[0]+'" alt="" loading="lazy" onerror="this.parentNode.remove()"><figcaption>'+f[1]+'</figcaption></figure>'}).join("");
 document.getElementById("film").innerHTML=one+one;
 
+var PK=[["Dパーキング","久米1丁目18",107,25,2],["ザ・パーク久米第4","久米1-20-2",127,-44,2],["タイムズ辻2丁目第4","辻2丁目6",0,-198,3],["Ｄビルパーキング","辻2丁目2",103,-207,4],["ザ・パーク久米第9","久米1-7-8",146,-212,4],["トロピカルパーキング久米","久米1-3-14",241,145,5],["タイムズ沖縄東町","東町27-12",212,195,5],["タイムズ辻2丁目第5","辻2丁目20",-250,-194,5]];
+function parkSVG(){
+ var M=window.EN_MAP;if(!M)return "";
+ var s='<svg viewBox="-320 -290 640 540" role="img" aria-label="会場と、まわりの有料駐車場8か所の位置">';
+ s+='<rect x="-320" y="-290" width="640" height="540" fill="#e9edf5"/>';
+ M.g.park.forEach(function(d){s+='<path d="'+d+'" fill="#d4e8cf"/>'});
+ M.g.c.forEach(function(d){s+='<path d="'+d+'" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>'});
+ M.g.b.forEach(function(d){s+='<path d="'+d+'" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round"/>'});
+ M.g.a.forEach(function(d){s+='<path d="'+d+'" fill="none" stroke="#e9cf9c" stroke-width="24" stroke-linecap="round"/><path d="'+d+'" fill="none" stroke="#fbe9c4" stroke-width="19" stroke-linecap="round"/>'});
+ [100,200,300].forEach(function(r,i){s+='<circle cx="0" cy="0" r="'+r+'" fill="none" stroke="#c22f4b" stroke-width="2" stroke-dasharray="8 8" opacity=".45"/><text x="'+(r*.707+4)+'" y="'+(r*.707+18)+'" font-size="17" fill="#c22f4b" font-weight="700" stroke="#fff" stroke-width="5" paint-order="stroke">歩いて約'+[2,3,5][i]+'分</text>'});
+ M.n.forEach(function(n){if(Math.abs(n[1])>300||n[2]<-280||n[2]>240)return;var a=n[3];if(a>90)a-=180;if(a<-90)a+=180;s+='<text transform="translate('+n[1]+' '+n[2]+') rotate('+a+')" text-anchor="middle" dy="6" font-size="17" fill="#6a6f86" stroke="#fbe9c4" stroke-width="5" paint-order="stroke">'+n[0]+'</text>'});
+ s+='<circle class="pulse" cx="0" cy="0" r="22" fill="#c22f4b"/><circle cx="0" cy="0" r="20" fill="#c22f4b" stroke="#fff" stroke-width="4"/><text x="0" y="8" text-anchor="middle" font-size="22" fill="#fff" font-weight="700">会</text><text x="-28" y="34" text-anchor="end" font-size="20" font-weight="700" fill="#c22f4b" stroke="#fff" stroke-width="6" paint-order="stroke">銀舎OKINAWA</text>';
+ PK.forEach(function(p,i){s+='<g class="pk" data-i="'+i+'" style="animation-delay:'+(.15*i)+'s"><rect x="'+(p[2]-19)+'" y="'+(p[3]-15)+'" width="38" height="30" rx="7" fill="#2f8f5b" stroke="#fff" stroke-width="3"/><text x="'+p[2]+'" y="'+(p[3]+7)+'" text-anchor="middle" font-size="18" fill="#fff" font-weight="700">P'+(i+1)+'</text></g>'});
+ s+='<g transform="translate(290 -255)"><path d="M0 -22 L9 4 L0 -2 L-9 4Z" fill="#1d2b55"/><text y="22" text-anchor="middle" font-size="16" fill="#1d2b55">北</text></g>';
+ return s+'</svg>';
+}
 function mapSVG(){
  var M=window.EN_MAP;if(!M)return "";
  var s='<svg viewBox="-260 -300 1160 820" role="img" aria-label="銀舎OKINAWAと、旭橋駅・県庁前駅・バス停・駐車場の位置">';
@@ -414,7 +450,7 @@ function mapSVG(){
  s+='<g class="m-g" data-m="train">';st.forEach(function(x){var p=x[1];s+='<rect x="'+(p[0]-18)+'" y="'+(p[1]-18)+'" width="36" height="36" rx="8" fill="#2c3f78"/><text x="'+p[0]+'" y="'+(p[1]+8)+'" text-anchor="middle" font-size="22" fill="#fff" font-weight="700">駅</text><text x="'+p[0]+'" y="'+(p[1]+50)+'" text-anchor="middle" font-size="26" font-weight="700" fill="#1d2b55" stroke="#fff" stroke-width="6" paint-order="stroke">'+x[0]+'</text>'});s+='</g>';
  var bs=[["上之蔵",13,-58,40,-12,"start"],["西武門",238,-130,0,-30,"middle"],["久米",358,59,30,8,"start"],["那覇バスターミナル",527,493,0,-28,"middle"]];
  s+='<g class="m-g" data-m="bus">';bs.forEach(function(b){s+='<circle cx="'+b[1]+'" cy="'+b[2]+'" r="15" fill="#2a7ab8" stroke="#fff" stroke-width="4"/><text x="'+b[1]+'" y="'+(b[2]+7)+'" text-anchor="middle" font-size="18" fill="#fff" font-weight="700">B</text><text x="'+(b[1]+b[3])+'" y="'+(b[2]+b[4])+'" text-anchor="'+b[5]+'" font-size="24" font-weight="700" fill="#1f5f92" stroke="#fff" stroke-width="6" paint-order="stroke">'+b[0]+'</text>'});s+='</g>';
- var pk=[["P1",107,25],["P2",126,-44],["P3",0,-198]];
+ var pk=PK.map(function(p,i){return ["P"+(i+1),p[2],p[3]]});
  s+='<g class="m-g" data-m="car">';pk.forEach(function(p){s+='<rect x="'+(p[1]-20)+'" y="'+(p[2]-16)+'" width="40" height="32" rx="7" fill="#2f8f5b" stroke="#fff" stroke-width="3"/><text x="'+p[1]+'" y="'+(p[2]+8)+'" text-anchor="middle" font-size="20" fill="#fff" font-weight="700">'+p[0]+'</text>'});s+='</g>';
  s+='<circle class="pulse" cx="0" cy="0" r="30" fill="#c22f4b"/><circle cx="0" cy="0" r="24" fill="#c22f4b" stroke="#fff" stroke-width="5"/><text x="0" y="9" text-anchor="middle" font-size="26" fill="#fff" font-weight="700">会</text>';
  s+='<text x="-40" y="-40" text-anchor="end" font-size="28" font-weight="700" fill="#c22f4b" stroke="#fff" stroke-width="7" paint-order="stroke">銀舎OKINAWA</text>';
@@ -423,6 +459,11 @@ function mapSVG(){
  return s+'</svg>';
 }
 var map=document.getElementById("map");map.innerHTML=mapSVG();
+var pm=document.getElementById("pmap"),pl=document.getElementById("plist");pm.innerHTML=parkSVG();
+pl.innerHTML=PK.map(function(p,i){return '<li data-i="'+i+'" tabindex="0"><b>P'+(i+1)+'</b><span>'+p[0]+'<br><small>'+p[1]+'</small></span><span class="w">徒歩約'+p[4]+'分</span></li>'}).join("");
+function hi(i){pm.querySelectorAll(".pk").forEach(function(g){g.classList.toggle("hi",g.dataset.i==i)});pl.querySelectorAll("li").forEach(function(l){l.classList.toggle("hi",l.dataset.i==i)})}
+pl.querySelectorAll("li").forEach(function(l){["mouseenter","focus","click"].forEach(function(ev){l.addEventListener(ev,function(){hi(l.dataset.i)})})});
+pm.querySelectorAll(".pk").forEach(function(g){g.addEventListener("mouseenter",function(){hi(g.dataset.i)})});
 function show(m){
  document.querySelectorAll(".access .tabs button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.m===m?"true":"false")});
  document.querySelectorAll(".pane").forEach(function(p){p.classList.toggle("on",p.id==="p-"+m)});
