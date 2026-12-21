@@ -307,7 +307,7 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
     <ul>
      <li>沖縄県立開邦高校の卒業生で、いま独身の方</li>
      <li>卒業期、県内・県外・海外は問いません</li>
-     <li>申し込みのときに、卒業期と独身であることを確認します</li>
+     <li>申し込みのときに、卒業期と独身であることを確認します（自己申告）</li>
      <li>参加費は10,000円（軽食・飲み物つき）</li>
      <li>申込締切は2027年1月4日（月）</li>
     </ul>
@@ -333,6 +333,9 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
 .join .btn.red[aria-disabled=true]{background:#ffffff26;cursor:default}
 .join .soon{font-size:.9rem;opacity:.85;margin-top:12px}
 .join .dead{display:inline-block;border:1.5px solid #ffffff88;border-radius:999px;padding:6px 22px;font-weight:700;font-size:1.05rem}
+.join .fw{max-width:680px;margin:0 auto 22px;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 12px 30px #0003}
+.join .fw iframe{display:block;width:100%;height:2050px;border:0}
+@media(max-width:760px){.join .fw iframe{height:2450px}}
 .join .items{display:inline-block;text-align:left;margin:0 0 26px;padding-left:1.2em}
 </style>
 <section class="join" id="join">
@@ -340,9 +343,10 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
   <h2><span class="sub">申し込み</span>参加を申し込む</h2>
   <p>申し込みはGoogleフォームで受け付けます。2〜3分で終わります。</p>
   <p class="dead">締切 2027年1月4日（月）</p>
-  <ul class="items"><li>お名前・卒業期</li><li>連絡先（メールアドレス）</li><li>独身であることの確認</li></ul>
-  <div><a class="btn red" id="formBtn" href="#join" aria-disabled="true">申込フォームは準備中です</a></div>
-  <p class="soon">フォームができしだい、ここから申し込めるようになります。</p>
+  <ul class="items"><li>お名前・ふりがな・卒業期</li><li>メールアドレス</li><li>独身であることの確認（自己申告）</li></ul>
+  <div class="fw"><iframe src="https://docs.google.com/forms/d/e/1FAIpQLSe0mILcIe0h6bmEr0pR1qFOH1DIiGaponVxDuo0mmjXILFQHQ/viewform?embedded=true" title="参加申込フォーム" loading="lazy">読み込んでいます…</iframe></div>
+  <div><a class="btn red" id="formBtn" href="https://docs.google.com/forms/d/e/1FAIpQLSe0mILcIe0h6bmEr0pR1qFOH1DIiGaponVxDuo0mmjXILFQHQ/viewform" target="_blank" rel="noopener">別の画面でフォームを開く</a></div>
+  <p class="soon" id="closed" hidden>申し込みの受付は終了しました。</p>
  </div>
 </section>
 
@@ -407,6 +411,7 @@ footer .cr{color:#aab3d3;flex:1 1 100%;line-height:1.7;overflow-wrap:anywhere}
 <script>
 {
 var FORM_URL="";
+if(Date.now()>=Date.parse("2027-01-05T00:00:00+09:00")){var fw=document.querySelector(".join .fw"),fb=document.getElementById("formBtn");if(fw)fw.remove();if(fb)fb.parentNode.remove();document.getElementById("closed").hidden=false;}
 if(FORM_URL){var b=document.getElementById("formBtn");b.href=FORM_URL;b.target="_blank";b.rel="noopener";b.removeAttribute("aria-disabled");b.textContent="Googleフォームで申し込む";document.querySelector(".soon").remove();}
 
 var C="https://commons.wikimedia.org/wiki/Special:FilePath/";
