@@ -77,8 +77,27 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
   <p class="dl">申込締切 2027年1月4日（月）</p>
   <div class="btns"><a class="btn red" href="#join">参加を申し込む</a><a class="btn line" href="#access">会場への行きかた</a></div>
  </div>
- <div class="film" aria-hidden="true"><div class="track" id="film"></div></div>
+ 
 </header>
+
+<style>
+.ig{padding:44px 0 28px}
+.ig .row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;-webkit-overflow-scrolling:touch}
+.ig .row>div{flex:0 0 min(340px,86vw);scroll-snap-align:start}
+.ig blockquote.instagram-media{margin:0!important;min-width:0!important;max-width:100%!important;width:100%!important;background:#fff;border-radius:12px!important;border:1px solid #e3e8f0!important;box-shadow:0 6px 18px #1d2b5514!important}
+.ig .more{margin:8px 0 0;font-size:.92rem}
+</style>
+<section class="ig" id="ig">
+ <div class="in">
+  <h2 class="rv"><span class="sub">銀舎OKINAWAのInstagramから</span>会場の雰囲気</h2>
+  <div class="row">
+   <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DhBj97Tk-Yr/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DhBj97Tk-Yr/" target="_blank" rel="noopener">Instagramで見る</a></blockquote></div>
+   <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dg3YA9LE2_u/" data-instgrm-version="14"><a href="https://www.instagram.com/p/Dg3YA9LE2_u/" target="_blank" rel="noopener">Instagramで見る</a></blockquote></div>
+   <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DggLERBEwlV/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DggLERBEwlV/" target="_blank" rel="noopener">Instagramで見る</a></blockquote></div>
+  </div>
+  <p class="more"><a href="https://www.instagram.com/ginshaokinawa/" target="_blank" rel="noopener">Instagramで @ginshaokinawa をもっと見る</a></p>
+ </div>
+</section>
 
 <style>
 .why .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
@@ -475,7 +494,7 @@ if(FORM_URL){var b=document.getElementById("formBtn");b.href=FORM_URL;b.target="
 var C="https://commons.wikimedia.org/wiki/Special:FilePath/";
 var FILM=[["https://static.wixstatic.com/media/4fc441_8866746739e1440b8479f917c6186b4b~mv2.jpg/v1/fill/w_520,h_390,q_85/ginsha.jpg","緑に包まれた銀舎OKINAWA"],["https://static.wixstatic.com/media/4fc441_7c0f5fff60024464a220a511e89bf40e~mv2.jpg/v1/fill/w_520,h_390,q_85/ginsha.jpg","3階 音楽サロン"],["https://static.wixstatic.com/media/4fc441_269b1e7c6e124799ba349910f3684f7e~mv2.jpg/v1/fill/w_520,h_390,q_85/ginsha.jpg","1936年製のスタインウェイ"],["https://static.wixstatic.com/media/4fc441_2645365501024dd197dbbbeac16208d7~mv2.jpg/v1/fill/w_520,h_390,q_85/ginsha.jpg","2階 ギャラリー"],["https://static.wixstatic.com/media/4fc441_01f7a5b3d47d41e0865e6ffd5f6f0956~mv2.jpg/v1/fill/w_520,h_390,q_85/ginsha.jpg","ギャラリーのテーブル"],["https://static.wixstatic.com/media/4fc441_19701f337ff1466e8a0c83e8ffdcf5da~mv2.jpg/v1/fill/w_520,h_390,q_85/ginsha.jpg","1階 テーブルウェアのお店"],["21455A17-852E-4CC9-986B-C4FADC634269.jpg","当日の2階ギャラリー"]];
 var one=FILM.map(function(f){return '<figure><img src="'+f[0]+'" alt="" loading="lazy" onerror="this.parentNode.remove()"><figcaption>'+f[1]+'</figcaption></figure>'}).join("");
-document.getElementById("film").innerHTML=one+one;
+var fm=document.getElementById("film");if(fm)fm.innerHTML=one+one;
 
 var PK=[["Dパーキング","久米1丁目18",107,25,2],["ザ・パーク久米第4","久米1-20-2",127,-44,2],["タイムズ辻2丁目第4","辻2丁目6",0,-198,3],["Ｄビルパーキング","辻2丁目2",103,-207,4],["ザ・パーク久米第9","久米1-7-8",146,-212,4],["トロピカルパーキング久米","久米1-3-14",241,145,5],["タイムズ沖縄東町","東町27-12",212,195,5],["タイムズ辻2丁目第5","辻2丁目20",-250,-194,5]];
 function parkSVG(){
@@ -605,5 +624,6 @@ h2{margin-bottom:16px}
 .meirin .ph img:first-child{aspect-ratio:4/3}
 @media(max-width:760px){section{padding:40px 0}.film img{height:110px}}
 </style>
+<script async src="https://www.instagram.com/embed.js"></script>
 </body>
 </html>
