@@ -87,17 +87,6 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
 .ig blockquote.instagram-media{margin:0!important;min-width:0!important;max-width:100%!important;width:100%!important;background:#fff;border-radius:12px!important;border:1px solid #e3e8f0!important;box-shadow:0 6px 18px #1d2b5514!important}
 .ig .more{margin:8px 0 0;font-size:.92rem}
 </style>
-<section class="ig" id="ig">
- <div class="in">
-  <h2 class="rv"><span class="sub">銀舎OKINAWAのInstagramから</span>会場の雰囲気</h2>
-  <div class="row">
-   <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DhBj97Tk-Yr/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DhBj97Tk-Yr/" target="_blank" rel="noopener">Instagramで見る</a></blockquote></div>
-   <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dg3YA9LE2_u/" data-instgrm-version="14"><a href="https://www.instagram.com/p/Dg3YA9LE2_u/" target="_blank" rel="noopener">Instagramで見る</a></blockquote></div>
-   <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DggLERBEwlV/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DggLERBEwlV/" target="_blank" rel="noopener">Instagramで見る</a></blockquote></div>
-  </div>
-  <p class="more"><a href="https://www.instagram.com/ginshaokinawa/" target="_blank" rel="noopener">Instagramで @ginshaokinawa をもっと見る</a></p>
- </div>
-</section>
 
 <style>
 .why .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
@@ -402,7 +391,7 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
   <p>申し込みはGoogleフォームで受け付けます。2〜3分で終わります。</p>
   <p class="dead">定員6名・締切 2027年1月4日（月）</p>
   <ul class="items"><li>お名前・ふりがな・卒業期</li><li>メールアドレス</li><li>独身であることの確認（自己申告）</li></ul>
-  <div class="fw"><iframe src="https://docs.google.com/forms/d/e/1FAIpQLSe0mILcIe0h6bmEr0pR1qFOH1DIiGaponVxDuo0mmjXILFQHQ/viewform?embedded=true" title="参加申込フォーム" loading="lazy">読み込んでいます…</iframe></div>
+  <details class="jd"><summary>この画面で申込フォームをひらく</summary><div class="fw"><iframe src="https://docs.google.com/forms/d/e/1FAIpQLSe0mILcIe0h6bmEr0pR1qFOH1DIiGaponVxDuo0mmjXILFQHQ/viewform?embedded=true" title="参加申込フォーム" loading="lazy">読み込んでいます…</iframe></div></details>
   <div><a class="btn red" id="formBtn" href="https://docs.google.com/forms/d/e/1FAIpQLSe0mILcIe0h6bmEr0pR1qFOH1DIiGaponVxDuo0mmjXILFQHQ/viewform" target="_blank" rel="noopener">別の画面でフォームを開く</a></div>
   <p class="soon" id="closed" hidden>申し込みの受付は終了しました。</p>
  </div>
@@ -477,6 +466,18 @@ footer .cr{color:#aab3d3;flex:1 1 100%;line-height:1.7;overflow-wrap:anywhere}
  html{scroll-behavior:auto}
 }
 </style>
+<section class="ig" id="ig">
+ <div class="in">
+  <h2 class="rv"><span class="sub">銀舎OKINAWAのInstagramから</span>会場の雰囲気</h2>
+  <div class="row">
+   <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DhBj97Tk-Yr/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DhBj97Tk-Yr/" target="_blank" rel="noopener">Instagramで見る</a></blockquote></div>
+   <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dg3YA9LE2_u/" data-instgrm-version="14"><a href="https://www.instagram.com/p/Dg3YA9LE2_u/" target="_blank" rel="noopener">Instagramで見る</a></blockquote></div>
+   <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DggLERBEwlV/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DggLERBEwlV/" target="_blank" rel="noopener">Instagramで見る</a></blockquote></div>
+  </div>
+  <p class="more"><a href="https://www.instagram.com/ginshaokinawa/" target="_blank" rel="noopener">Instagramで @ginshaokinawa をもっと見る</a></p>
+ </div>
+</section>
+
 <footer>
  <div class="in">
   <p class="org2"><strong>えんむすび同窓会</strong><br>主催：株式会社I Labs（崎原有希）</p>
@@ -490,7 +491,7 @@ footer .cr{color:#aab3d3;flex:1 1 100%;line-height:1.7;overflow-wrap:anywhere}
 {
 var FORM_URL="";
 if(Date.now()>=Date.parse("2027-01-15T18:00:00+09:00")){var sb=document.getElementById("svBtn");sb.href="https://docs.google.com/forms/d/e/1FAIpQLScSkOwQiciOit9as8YEXH8HR2hPnu-uXuu4ZTRQCE-eRidZww/viewform";sb.target="_blank";sb.rel="noopener";sb.removeAttribute("aria-disabled");sb.textContent="別の画面でアンケートを開く";var sw=document.getElementById("svWrap");if(sw){var fr=sw.querySelector("iframe");fr.src=fr.dataset.src;sw.hidden=false;}}
-if(Date.now()>=Date.parse("2027-01-05T00:00:00+09:00")){var fw=document.querySelector(".join .fw"),fb=document.getElementById("formBtn");if(fw)fw.remove();if(fb)fb.parentNode.remove();document.getElementById("closed").hidden=false;}
+if(Date.now()>=Date.parse("2027-01-05T00:00:00+09:00")){var fw=document.querySelector(".join .fw"),fb=document.getElementById("formBtn");if(fw)(fw.closest("details")||fw).remove();if(fb)fb.parentNode.remove();document.getElementById("closed").hidden=false;}
 if(FORM_URL){var b=document.getElementById("formBtn");b.href=FORM_URL;b.target="_blank";b.rel="noopener";b.removeAttribute("aria-disabled");b.textContent="Googleフォームで申し込む";document.querySelector(".soon").remove();}
 
 var C="https://commons.wikimedia.org/wiki/Special:FilePath/";
@@ -630,6 +631,40 @@ h2{margin-bottom:16px}
 <style>
 footer .org2{background:#fff;color:var(--sumi);border-radius:16px;padding:12px 22px;box-shadow:0 6px 16px #1d2b551f;line-height:1.55}
 footer .org2 strong{font-size:1.12em;color:var(--ai)}
+</style>
+<style>
+.jd{max-width:680px;margin:0 auto 18px}
+.jd>summary{list-style:none;display:inline-block;cursor:pointer;font-weight:700;color:var(--ai);background:#fff;border:2px solid var(--ai);border-radius:999px;padding:10px 26px;margin:0 0 16px;transition:background .2s,color .2s}
+.jd>summary::-webkit-details-marker{display:none}
+.jd>summary::before{content:"＋ "}
+.jd[open]>summary::before{content:"－ "}
+.jd>summary:hover{background:var(--ai);color:#fff}
+.jd[open]>summary{margin-bottom:18px}
+.park{margin-top:32px}
+.park h3{font-size:1.2rem;margin:0 0 10px}
+.park .pg{grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:16px;align-items:center}
+#pmap{border-radius:14px}
+#plist{gap:5px}
+#plist li{grid-template-columns:28px 1fr auto;gap:8px;padding:5px 10px;font-size:.86rem;line-height:1.35;border-radius:9px}
+#plist li b{height:24px;font-size:.78rem;border-radius:6px}
+#plist li small{font-size:.78rem}
+.park .warn{font-size:.82rem;padding:8px 12px;margin-top:10px}
+@media(max-width:760px){
+ .park .pg{grid-template-columns:1fr;gap:10px}
+ #pmap{max-width:380px;width:100%;margin:0 auto}
+ #plist{grid-template-columns:1fr 1fr}
+ #plist li{grid-template-columns:24px 1fr;padding:5px 8px;font-size:.8rem}
+ #plist li .w{grid-column:2;font-size:.76rem}
+ #plist li small{display:none}
+}
+.ig{padding:36px 0 32px;background:var(--usu)}
+.ig h2{font-size:1.35rem}
+.ig .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;overflow:visible;padding:0}
+.ig .row>div{height:360px;overflow:hidden;border-radius:12px;background:#fff}
+@media(max-width:760px){
+ .ig .row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+ .ig .row>div{flex:0 0 72vw;height:330px;scroll-snap-align:start}
+}
 </style>
 </body>
 </html>
