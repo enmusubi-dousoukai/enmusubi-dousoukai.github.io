@@ -387,7 +387,6 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
   <ul class="items"><li>お名前・ふりがな・卒業期</li><li>メールアドレス</li><li>独身であることの確認（自己申告）</li></ul>
   <div class="fw"><iframe src="https://docs.google.com/forms/d/e/1FAIpQLSe0mILcIe0h6bmEr0pR1qFOH1DIiGaponVxDuo0mmjXILFQHQ/viewform?embedded=true" title="参加申込フォーム" loading="lazy">読み込んでいます…</iframe></div>
   <div><a class="btn red" id="formBtn" href="https://docs.google.com/forms/d/e/1FAIpQLSe0mILcIe0h6bmEr0pR1qFOH1DIiGaponVxDuo0mmjXILFQHQ/viewform" target="_blank" rel="noopener">別の画面でフォームを開く</a></div>
-  <p class="sv">会のあとに、任意・匿名のアンケートにご協力をお願いすることがあります（答えなくても参加できます）。<a id="svBtn" href="#join" aria-disabled="true">会のあとにここから回答できます</a><span id="svNote"></span></p>
   <p class="soon" id="closed" hidden>申し込みの受付は終了しました。</p>
  </div>
 </section>
@@ -400,6 +399,24 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
 .faq details[open] summary::before{content:"－"}
 .faq details p{margin:8px 0 0 1.6em}
 </style>
+<style>
+.survey{background:var(--usu);text-align:center}
+.survey p{max-width:36em;margin:0 auto 20px}
+.survey .note{font-size:.9rem;color:#4a5170}
+.survey .btn[aria-disabled=true]{background:#d5deea;color:var(--ai);cursor:default;animation:none}
+.svw{max-width:680px;margin:0 auto 22px;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 12px 30px #1d2b5520}
+.svw iframe{display:block;width:100%;height:2300px;border:0}
+</style>
+<section class="survey" id="survey">
+ <div class="in rv">
+  <h2><span class="sub">参加した方へ</span>事後アンケートのお願い</h2>
+  <p>会のあとに、3分ほどのアンケートにご協力ください。今後の会づくりと、沖縄に戻る・残るきっかけを調べる調査（株式会社I Labs）に使わせていただきます。</p>
+  <p class="note">回答は任意・匿名です。お名前や連絡先は聞きません。答えなくても、これからのご案内に影響はありません。</p>
+  <div class="svw" id="svWrap" hidden><iframe src="about:blank" data-src="https://docs.google.com/forms/d/e/1FAIpQLScSkOwQiciOit9as8YEXH8HR2hPnu-uXuu4ZTRQCE-eRidZww/viewform?embedded=true" title="事後アンケート" loading="lazy"></iframe></div>
+  <div><a class="btn red" id="svBtn" href="#survey" aria-disabled="true">1月15日 18時から回答できます</a></div>
+ </div>
+</section>
+
 <section class="faq" id="faq">
  <div class="in narrow rv">
   <h2><span class="sub">よくある質問</span>気になること</h2>
@@ -455,7 +472,7 @@ footer .cr{color:#aab3d3;flex:1 1 100%;line-height:1.7;overflow-wrap:anywhere}
 <script>
 {
 var FORM_URL="";
-if(Date.now()>=Date.parse("2027-01-15T18:00:00+09:00")){var sb=document.getElementById("svBtn");sb.href="https://docs.google.com/forms/d/e/1FAIpQLScSkOwQiciOit9as8YEXH8HR2hPnu-uXuu4ZTRQCE-eRidZww/viewform";sb.target="_blank";sb.rel="noopener";sb.removeAttribute("aria-disabled");sb.textContent="アンケートに答える（任意・匿名）";}
+if(Date.now()>=Date.parse("2027-01-15T18:00:00+09:00")){var sb=document.getElementById("svBtn");sb.href="https://docs.google.com/forms/d/e/1FAIpQLScSkOwQiciOit9as8YEXH8HR2hPnu-uXuu4ZTRQCE-eRidZww/viewform";sb.target="_blank";sb.rel="noopener";sb.removeAttribute("aria-disabled");sb.textContent="別の画面でアンケートを開く";var sw=document.getElementById("svWrap");if(sw){var fr=sw.querySelector("iframe");fr.src=fr.dataset.src;sw.hidden=false;}}
 if(Date.now()>=Date.parse("2027-01-05T00:00:00+09:00")){var fw=document.querySelector(".join .fw"),fb=document.getElementById("formBtn");if(fw)fw.remove();if(fb)fb.parentNode.remove();document.getElementById("closed").hidden=false;}
 if(FORM_URL){var b=document.getElementById("formBtn");b.href=FORM_URL;b.target="_blank";b.rel="noopener";b.removeAttribute("aria-disabled");b.textContent="Googleフォームで申し込む";document.querySelector(".soon").remove();}
 
