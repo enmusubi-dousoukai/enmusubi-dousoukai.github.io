@@ -61,15 +61,38 @@ h2 .sub{display:block;font-size:.95rem;font-family:"Zen Kaku Gothic New",sans-se
 .film:hover .track{animation-play-state:paused}
 .hero .dl{margin:-10px 0 22px;font-size:.98rem;font-weight:700;color:#ffd1da}
 </style>
+<style>
+.dance{display:block;width:min(720px,100%);height:auto;margin:10px auto 6px;overflow:visible}
+.dance .floor{fill:#1d2b550a;stroke:#1d2b5514}
+.dance .box{fill:none;stroke:var(--kin);stroke-width:1.6;stroke-dasharray:4 6;opacity:.55}
+.dance .ft{transition:transform .42s cubic-bezier(.5,.05,.25,1)}
+.dance .ft ellipse,.dance .ft circle{fill:var(--ai)}
+.dance .ft.R ellipse,.dance .ft.R circle{fill:var(--beni)}
+.dance .ft text{fill:#fff;font:700 14px "Zen Kaku Gothic New",sans-serif;text-anchor:middle}
+.dance .ft.go ellipse{filter:drop-shadow(0 4px 6px #1d2b5540)}
+.dance .cnt text{font:700 54px "Zen Old Mincho",serif;fill:#1d2b5533;text-anchor:middle;transition:fill .2s,transform .2s;transform-box:fill-box;transform-origin:center}
+.dance .cnt text.on{fill:var(--beni);transform:scale(1.18)}
+.dance .cap{font:700 16px "Zen Kaku Gothic New",sans-serif;fill:#4a5170;text-anchor:middle}
+.dance .wk{fill:#fff;stroke:#1d2b5526;transition:fill .25s}
+.dance .wk.on{fill:#f6d5dc}
+.dance .bk{fill:var(--ai)}
+.dance .nt{font:22px serif;fill:var(--kin);animation:nt 2.4s ease-out forwards}
+@keyframes nt{0%{opacity:0;transform:translate(0,0)}15%{opacity:.9}100%{opacity:0;transform:translate(14px,-120px)}}
+@media(max-width:760px){.dance{margin:4px auto 2px}}
+@media(prefers-reduced-motion:reduce){.dance .ft,.dance .cnt text,.dance .wk{transition:none}.dance .nt{display:none}}
+</style>
 <header class="hero">
  <div class="in">
   <p class="org">ピアノの生演奏で踊る、社交ダンスのワークショップ</p>
-  <svg class="thread" viewBox="0 0 720 200" role="img" aria-label="ふたつの点から伸びた線が、真ん中で結ばれる">
-   <circle class="seat" cx="80" cy="150" r="9"/><circle class="seat" cx="640" cy="150" r="9"/>
-   <text x="80" y="186" text-anchor="middle">はじめの一歩</text>
-   <text x="640" y="186" text-anchor="middle">ふたりで一曲</text>
-   <path class="line" pathLength="1" d="M80 150 C140 40 220 190 300 120 C330 95 342 80 360 112 C378 144 392 96 360 90 C330 84 340 132 368 122 C420 104 470 40 540 110 C590 160 620 120 640 150"/>
-   <g class="knot"><circle cx="360" cy="112" r="16" fill="none" stroke="#c22f4b" stroke-width="2" opacity=".5"/><circle cx="360" cy="112" r="5" fill="#c22f4b"/></g>
+  <svg class="dance" viewBox="0 0 720 228" role="img" aria-label="ワルツの基本、ボックスステップ。1・2・3のリズムで足を四角く運ぶ様子">
+   <ellipse class="floor" cx="310" cy="100" rx="170" ry="84"/>
+   <path class="box" d="M250 60 H370 V140 H250 Z"/>
+   <g class="ft L" id="ftL"><ellipse cx="0" cy="-9" rx="14" ry="22"/><circle cx="0" cy="19" r="10"/><text x="0" y="-4">L</text></g>
+   <g class="ft R" id="ftR"><ellipse cx="0" cy="-9" rx="14" ry="22"/><circle cx="0" cy="19" r="10"/><text x="0" y="-4">R</text></g>
+   <g class="cnt" id="cnt"><text x="545" y="98" data-b="0">1</text><text x="605" y="98" data-b="1">2</text><text x="665" y="98" data-b="2">3</text></g>
+   <text class="cap" x="605" y="138">ワルツのボックスステップ</text>
+   <g class="keys"><rect class="wk" x="40" y="192" width="44" height="32" rx="4"/><rect class="wk" x="86" y="192" width="44" height="32" rx="4"/><rect class="wk" x="132" y="192" width="44" height="32" rx="4"/><rect class="wk" x="178" y="192" width="44" height="32" rx="4"/><rect class="wk" x="224" y="192" width="44" height="32" rx="4"/><rect class="wk" x="270" y="192" width="44" height="32" rx="4"/><rect class="wk" x="316" y="192" width="44" height="32" rx="4"/><rect class="wk" x="362" y="192" width="44" height="32" rx="4"/><rect class="wk" x="408" y="192" width="44" height="32" rx="4"/><rect class="wk" x="454" y="192" width="44" height="32" rx="4"/><rect class="wk" x="500" y="192" width="44" height="32" rx="4"/><rect class="wk" x="546" y="192" width="44" height="32" rx="4"/><rect class="wk" x="592" y="192" width="44" height="32" rx="4"/><rect class="wk" x="638" y="192" width="44" height="32" rx="4"/><rect class="bk" x="71" y="192" width="26" height="19" rx="3"/><rect class="bk" x="117" y="192" width="26" height="19" rx="3"/><rect class="bk" x="209" y="192" width="26" height="19" rx="3"/><rect class="bk" x="255" y="192" width="26" height="19" rx="3"/><rect class="bk" x="301" y="192" width="26" height="19" rx="3"/><rect class="bk" x="393" y="192" width="26" height="19" rx="3"/><rect class="bk" x="439" y="192" width="26" height="19" rx="3"/><rect class="bk" x="531" y="192" width="26" height="19" rx="3"/><rect class="bk" x="577" y="192" width="26" height="19" rx="3"/><rect class="bk" x="623" y="192" width="26" height="19" rx="3"/></g>
+   <g id="notes"></g>
   </svg>
   <h1><span class="nb">はじめての</span><span class="nb">社交ダンス</span> <span class="nb in">in 銀舎</span></h1>
   <p class="lead">ピアノの生演奏で、基本のステップから。</p>
@@ -771,5 +794,19 @@ footer .org2 strong{font-size:1.12em;color:var(--ai)}
 <style>.av{display:grid;place-items:center;flex:none;border-radius:50%;background:var(--beni);color:#fff;font-family:"Zen Old Mincho",serif;font-weight:700}.mc .av{width:96px;height:96px;font-size:2.4rem;border:4px solid #f6d6dc}.join .dmc .av{width:60px;height:60px;font-size:1.5rem}@media(max-width:760px){.mc .av{width:64px;height:64px;font-size:1.6rem;border-width:3px}.join .dmc .av{width:46px;height:46px;font-size:1.2rem}}</style>
 <style>.stp .mk{opacity:1!important}.mk,.mk.st,.mk.st.done,.mk:hover,.mk img{animation:none!important;transform:none!important;transition:none!important}.mk::after{display:none!important}</style>
 <style>.hero h1 .in{font-size:.62em;color:var(--beni);letter-spacing:.02em}</style>
+<script>
+(()=>{const L=document.getElementById('ftL'),R=document.getElementById('ftR');if(!L)return;
+const P=[[[250,140],[310,140]],[[250,60],[310,140]],[[250,60],[370,60]],[[310,60],[370,60]],[[310,60],[370,140]],[[250,140],[370,140]],[[250,140],[310,140]]];
+const mv=[null,'L','R','L','R','L','R'];
+const set=i=>{const[a,b]=P[i];L.style.transform=`translate(${a[0]}px,${a[1]}px)`;R.style.transform=`translate(${b[0]}px,${b[1]}px)`;L.classList.toggle('go',mv[i]==='L');R.classList.toggle('go',mv[i]==='R')};
+set(0);if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const cs=[...document.querySelectorAll('#cnt text')],wk=[...document.querySelectorAll('.dance .wk')],ng=document.getElementById('notes');
+const scale=[0,2,4,7,4,2];let i=0,run=false,t=null;
+const tick=()=>{i=i%6+1;set(i);const b=(i-1)%3;cs.forEach((c,k)=>c.classList.toggle('on',k===b));
+wk.forEach(w=>w.classList.remove('on'));const k=wk[scale[i-1]+ (b===0?0:7)];if(k){k.classList.add('on')}
+if(b===0){const n=document.createElementNS('http://www.w3.org/2000/svg','text');n.setAttribute('class','nt');n.setAttribute('x',60+Math.random()*560);n.setAttribute('y',186);n.textContent=Math.random()<.5?'♪':'♩';ng.appendChild(n);setTimeout(()=>n.remove(),2500)}};
+const io=new IntersectionObserver(e=>{const v=e[0].isIntersecting;if(v&&!run){run=true;t=setTimeout(function f(){tick();t=setTimeout(f,i%3===0?760:620)},900)}else if(!v&&run){run=false;clearTimeout(t)}});
+io.observe(document.querySelector('.dance'));})();
+</script>
 </body>
 </html>
