@@ -203,7 +203,10 @@ h2{font-size:clamp(1.6rem,3.6vw,2.3rem);margin-bottom:28px;padding-left:18px;bor
 .survey .btn{color:var(--mori)}
 
 footer{background:var(--mori2);color:#cfd8d2;padding:56px 0 40px;font-size:.88rem}
-footer .in{display:grid;gap:22px}
+footer .in{display:grid;grid-template-columns:1fr auto;gap:22px 40px;align-items:end}
+footer .org2,footer .cr{grid-column:1}
+footer .mk{grid-column:2;grid-row:1/3;justify-self:end!important;align-self:end}
+@media(max-width:860px){footer .in{grid-template-columns:1fr}footer .mk{grid-column:1;grid-row:3}}
 footer .org2{margin:0;font-family:"Zen Old Mincho",serif;color:var(--zoge);font-size:1.2rem}
 footer .org2 small{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:.85rem;color:#cfd8d2;margin-top:4px}
 .mk{display:inline-flex;align-items:center;gap:12px;background:var(--zoge);color:var(--sumi);text-decoration:none;border-radius:4px;padding:10px 18px 10px 10px;line-height:1.5;justify-self:start}
