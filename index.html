@@ -34,8 +34,11 @@ h2{font-size:clamp(1.6rem,3.6vw,2.3rem);margin-bottom:28px;padding-left:18px;bor
 /* hero */
 .hero{background:radial-gradient(90% 70% at 78% 30%,#1d4d44 0%,var(--mori) 45%,var(--mori2) 100%);color:var(--zoge);position:relative;overflow:hidden;min-height:min(92vh,820px);display:flex;flex-direction:column}
 .hero .in{flex:1;display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:center;padding-top:56px;padding-bottom:40px;width:100%}
-.hero .date{font-family:"Zen Old Mincho",serif;color:var(--shin2);font-size:1.05rem;letter-spacing:.14em;margin:0 0 22px}
-.hero .date b{font-size:2.4rem;letter-spacing:.04em;margin-right:6px;font-weight:700}
+.hero .date{font-family:"Zen Old Mincho",serif;color:var(--shin2);display:inline-flex;align-items:center;gap:14px;margin:0 0 26px;padding:10px 22px 10px 18px;border:1px solid #d9b77a99;border-radius:4px;background:#0c28238c;line-height:1}
+.hero .date .y{writing-mode:vertical-rl;font-size:.9rem;letter-spacing:.2em;color:#d9b77acc}
+.hero .date b{font-size:clamp(3.4rem,7vw,5rem);letter-spacing:.02em;font-weight:700;color:#f3d797;text-shadow:0 2px 18px #d9b77a55}
+.hero .date .w{display:grid;place-items:center;width:2.4em;height:2.4em;border-radius:50%;background:var(--beni);color:#fff;font-size:1.05rem;font-weight:700}
+.hero .date .t{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:700;font-size:1.25rem;line-height:1.25;color:var(--zoge);letter-spacing:.06em}
 .hero h1{font-size:clamp(2.6rem,6.8vw,5rem);line-height:1.18;letter-spacing:.08em}
 .hero h1 .at{display:block;font-size:.42em;color:var(--shin2);font-weight:400;letter-spacing:.2em;margin-top:14px}
 .hero .lead{font-size:clamp(1rem,1.8vw,1.15rem);margin:26px 0 8px;opacity:.92}
@@ -214,7 +217,7 @@ footer .org2 small{display:block;font-family:"Zen Kaku Gothic New",sans-serif;fo
  .hero{min-height:0}
  .hero .in{grid-template-columns:1fr;gap:8px;padding-top:40px;padding-bottom:24px}
  .dance{max-width:300px;order:2;margin-top:6px}
- .hero .date b{font-size:2rem}
+ .hero .date{gap:10px;padding:8px 16px 8px 12px}.hero .date .t{font-size:1.05rem}
  .about .wrap,.info .wrap,.access .grid,.venue .wrap,.pg{grid-template-columns:1fr;gap:28px}
  .about figure img{aspect-ratio:16/10}
  .pts li{grid-template-columns:1fr;gap:2px}
@@ -237,7 +240,7 @@ footer .org2 small{display:block;font-family:"Zen Kaku Gothic New",sans-serif;fo
 <header class="hero">
  <div class="in">
   <div>
-   <p class="date"><b>1.15</b>2027 金　18:00–20:00</p>
+   <p class="date"><span class="y">2027</span><b>1.15</b><span class="w">金</span><span class="t">18:00<br>–20:00</span></p>
    <h1><span class="nb">はじめての</span><br><span class="nb">社交ダンス</span><span class="at">in 銀舎</span></h1>
    <p class="lead">ピアノの生演奏で、基本のステップから。</p>
    <p class="meta"><span>那覇・銀舎OKINAWA</span><span>定員6名</span><span>締切 1/4（月）</span></p>
