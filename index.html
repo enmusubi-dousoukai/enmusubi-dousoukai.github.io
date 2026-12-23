@@ -45,23 +45,28 @@ h2{font-size:clamp(1.6rem,3.6vw,2.3rem);margin-bottom:28px;padding-left:18px;bor
 .hero .btns{display:flex;gap:14px;flex-wrap:wrap}
 .hero .btn.ghost{color:var(--zoge)}
 .dance{width:100%;max-width:520px;height:auto;justify-self:center;overflow:visible}
-.dance .floor{fill:#f4efe40a;stroke:#d9b77a40}
+.dance .floor{fill:#f4efe40d;stroke:#d9b77a55}
 .dance .box{fill:none;stroke:var(--shin2);stroke-width:1.4;stroke-dasharray:3 7;opacity:.7}
 .dance .cpl{transition:transform .5s cubic-bezier(.45,.05,.3,1)}
-.dance .sh{fill:#00000040}
+.dance .sh{fill:#00000055}
 .dance .bob{transition:transform .3s ease-in-out}
 .dance .cpl.dn .bob{transform:translateY(5px)}
 .dance .cpl.up .bob{transform:translateY(-6px)}
-.dance .ld .bd,.dance .ld .hd,.dance .fl .hd{fill:var(--zoge)}
-.dance .ld .lg{stroke:var(--zoge);stroke-width:8;stroke-linecap:round;transition:transform .3s ease}
-.dance .fl .bd,.dance .fl .sk{fill:#d8445c}
-.dance .sk{transform-box:fill-box;transform-origin:50% 0;transition:transform .45s ease}
-.dance .cpl.sw .sk{transform:skewX(-10deg)}
-.dance .cpl.sw2 .sk{transform:skewX(9deg)}
-.dance .lg{transform-box:fill-box;transform-origin:50% 0}
-.dance .cpl.a .lg1{transform:rotate(16deg)}.dance .cpl.a .lg2{transform:rotate(-8deg)}
-.dance .cpl.b .lg1{transform:rotate(-10deg)}.dance .cpl.b .lg2{transform:rotate(14deg)}
-.dance .arm{fill:none;stroke:var(--zoge);stroke-width:5;stroke-linecap:round}
+.dance .coat,.dance .lg{fill:url(#gCoat)}
+.dance .lg{transition:transform .3s ease;transform-box:fill-box;transform-origin:50% 0}
+.dance .shoe{fill:#111;transition:transform .3s ease}
+.dance .shirt{fill:#fff}
+.dance .skin{fill:url(#gSkin)}
+.dance .hair{fill:#3a2418}
+.dance .sk,.dance .bodice{fill:url(#gDress)}
+.dance .fold{fill:none;stroke:#8e0a27;stroke-width:1.4;opacity:.55}
+.dance .sk,.dance .fold{transform-box:view-box;transform-origin:19px -94px;transition:transform .45s ease}
+.dance .armc{fill:none;stroke:url(#gCoat);stroke-width:7;stroke-linecap:round}
+.dance .arms{fill:none;stroke:#f3c6a3;stroke-width:4.5;stroke-linecap:round}
+.dance .cpl.sw .sk,.dance .cpl.sw .fold{transform:skewX(-9deg)}
+.dance .cpl.sw2 .sk,.dance .cpl.sw2 .fold{transform:skewX(8deg)}
+.dance .cpl.a .lg1{transform:rotate(14deg)}.dance .cpl.a .lg2{transform:rotate(-8deg)}
+.dance .cpl.b .lg1{transform:rotate(-9deg)}.dance .cpl.b .lg2{transform:rotate(12deg)}
 .dance .cnt text{font:700 60px "Zen Old Mincho",serif;fill:#f4efe42e;text-anchor:middle;transition:fill .2s,transform .2s;transform-box:fill-box;transform-origin:center}
 .dance .cnt text.on{fill:var(--shin2);transform:scale(1.15)}
 .dance .cap{font:400 15px "Zen Kaku Gothic New",sans-serif;fill:#cfd8d2;text-anchor:middle;letter-spacing:.12em}
@@ -239,27 +244,49 @@ footer .org2 small{display:block;font-family:"Zen Kaku Gothic New",sans-serif;fo
    <div class="btns"><a class="btn red" href="#join">参加を申し込む</a><a class="btn ghost" href="#access">会場への行きかた</a></div>
   </div>
   <svg class="dance" viewBox="0 0 520 300" role="img" aria-label="ワルツのボックスステップを踊るふたり。1・2・3のリズムで四角く動く様子">
-   <ellipse class="floor" cx="200" cy="200" rx="190" ry="70"/>
-   <path class="box" d="M160 170 H240 V235 H160 Z"/>
+   <defs>
+    <linearGradient id="gDress" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a72"/><stop offset=".55" stop-color="#e3183f"/><stop offset="1" stop-color="#a50c2e"/></linearGradient>
+    <linearGradient id="gCoat" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a7cf0"/><stop offset=".6" stop-color="#2450c8"/><stop offset="1" stop-color="#16348f"/></linearGradient>
+    <linearGradient id="gSkin" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd9b8"/><stop offset="1" stop-color="#e9b48c"/></linearGradient>
+    <radialGradient id="gSpot" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3d6" stop-opacity=".22"/><stop offset="1" stop-color="#fff3d6" stop-opacity="0"/></radialGradient>
+   </defs>
+   <ellipse class="floor" cx="200" cy="205" rx="190" ry="68"/>
+   <path class="box" d="M160 175 H240 V240 H160 Z"/>
    <g id="cpl" class="cpl">
-    <ellipse class="sh" cx="0" cy="2" rx="46" ry="8"/>
+    <ellipse cx="0" cy="-70" rx="90" ry="110" fill="url(#gSpot)"/>
+    <ellipse class="sh" cx="2" cy="2" rx="52" ry="8"/>
     <g class="bob">
+     <path class="arms" d="M14 -126 Q-12 -150 -45 -149"/>
      <g class="ld">
-      <line class="lg lg1" x1="-20" y1="-58" x2="-26" y2="0"/>
-      <line class="lg lg2" x1="-14" y1="-58" x2="-8" y2="0"/>
-      <path class="bd" d="M-34 -104 Q-17 -112 -4 -104 L-8 -58 L-30 -58 Z"/>
-      <circle class="hd" cx="-19" cy="-122" r="11"/>
+      <path class="lg lg1" d="M-25 -84 L-13 -84 L-15 -44 L-20 -4 L-28 -4 L-25 -44 Z"/>
+      <path class="lg lg2" d="M-16 -84 L-4 -84 L-6 -44 L-4 -4 L-12 -4 L-15 -44 Z"/>
+      <path class="shoe s1" d="M-31 -5 h12 q4 0 4 4 h-16 Z"/>
+      <path class="shoe s2" d="M-14 -5 h11 q5 0 5 4 h-16 Z"/>
+      <path class="coat" d="M-30 -130 Q-18 -138 -6 -134 Q-1 -126 -3 -110 L-4 -84 L-11 -80 L-27 -82 L-37 -52 L-33 -82 L-34 -110 Q-35 -124 -30 -130 Z"/>
+      <path class="shirt" d="M-10 -133 L-4 -131 L-5 -119 Z"/>
+      <rect class="skin" x="-18" y="-141" width="7" height="8" rx="2"/>
+      <ellipse class="skin" cx="-14" cy="-149" rx="9" ry="10.5"/>
+      <path class="hair" d="M-23 -151 Q-23 -161 -12 -161 Q-4 -160 -5 -152 Q-10 -156 -15 -154 Q-19 -149 -21 -144 Q-24 -146 -23 -151 Z"/>
      </g>
+     <path class="armc" d="M-30 -126 Q-44 -132 -46 -148"/>
+     <circle class="skin" cx="-46" cy="-149" r="3.6"/>
+     <path class="armc" d="M-8 -126 Q6 -120 18 -112"/>
      <g class="fl">
-      <path class="sk" d="M10 -64 L28 -64 Q46 -30 52 0 Q30 6 2 0 Q4 -30 10 -64 Z"/>
-      <g transform="rotate(8 19 -64)"><path class="bd" d="M8 -100 Q20 -106 30 -98 L28 -64 L10 -64 Z"/><circle class="hd" cx="22" cy="-117" r="10"/></g>
+      <path class="sk" d="M8 -94 L30 -94 Q44 -60 62 -8 Q64 0 54 2 Q30 6 6 2 Q-8 0 -6 -8 Q0 -60 8 -94 Z"/>
+      <path class="fold" d="M14 -84 Q10 -40 4 0 M22 -86 Q26 -40 30 2 M28 -84 Q40 -44 50 0"/>
+      <g transform="rotate(10 19 -94)">
+       <path class="bodice" d="M10 -132 Q20 -138 30 -132 L29 -112 Q27 -100 29 -94 L9 -94 Q11 -104 10 -114 Z"/>
+       <rect class="skin" x="16" y="-140" width="7" height="8" rx="2"/>
+       <ellipse class="skin" cx="22" cy="-149" rx="8.5" ry="10.5"/>
+       <path class="hair" d="M14 -152 Q16 -163 26 -161 Q34 -158 32 -148 Q36 -146 35 -140 Q30 -138 29 -143 Q30 -151 23 -155 Q17 -154 14 -152 Z"/>
+       <circle class="hair" cx="33" cy="-151" r="5"/>
+      </g>
      </g>
-     <path class="arm" d="M-30 -100 Q-24 -122 -6 -128 Q8 -124 12 -100"/>
-     <path class="arm" d="M-8 -98 Q8 -92 20 -84"/>
+     <path class="arms" d="M24 -124 Q12 -132 -4 -130"/>
     </g>
    </g>
    <g class="cnt" id="cnt"><text x="440" y="132">1</text><text x="440" y="202">2</text><text x="440" y="272">3</text></g>
-   <text class="cap" x="200" y="292">ワルツのボックスステップ</text>
+   <text class="cap" x="200" y="294">ワルツのボックスステップ</text>
   </svg>
  </div>
  <div class="keys" id="keys" aria-hidden="true"></div>
@@ -495,8 +522,8 @@ addEventListener("scroll",function(){requestAnimationFrame(chk)},{passive:true})
 <script async src="https://www.instagram.com/embed.js"></script>
 <script>
 (()=>{const C=document.getElementById('cpl');if(!C)return;
-const P=[[160,235],[160,170],[240,170],[240,170],[240,235],[160,235],[160,235]];
-const set=i=>{const[x,y]=P[i];const s=.84+(y-170)/65*.16;C.style.transform='translate('+x+'px,'+y+'px) scale('+s+')'};
+const P=[[160,240],[160,175],[240,175],[240,175],[240,240],[160,240],[160,240]];
+const set=i=>{const[x,y]=P[i];const s=.8+(y-175)/65*.16;C.style.transform='translate('+x+'px,'+y+'px) scale('+s+')'};
 set(0);
 const kb=document.getElementById('keys'),N=window.innerWidth<861?21:35;let ks=[];
 for(let k=0;k<N;k++){const i=document.createElement('i');kb.appendChild(i);ks.push(i)}
